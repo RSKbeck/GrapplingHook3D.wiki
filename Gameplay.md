@@ -1,8 +1,6 @@
 I want to see everything described in this section, as appropriate.
 
-
-
-Gameplay 
+From The Book:
 
 5.1: Overview  This is where you describe the core gameplay. This should tie directly into your physical or software prototype. Use your prototype as the model, and give an overview of how it functions. 
 
