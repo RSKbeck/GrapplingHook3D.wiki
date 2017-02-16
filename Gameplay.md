@@ -1,4 +1,8 @@
+###5.1 Core Gameplay
+
 The core gameplay revolves around rapid decision making while 3D platforming. There is no map to memorize, no shortcuts to learn to get to the end of the level. You use tools such as your grappling hook to conquer the stage and advance as far as you can, for a new experience each time. In our software prototype, this grappling hook will pull you towards and slingshot you past objects, either launching you in the air, catching you while you fall, or propelling you forwards. This sense of speed and freedom really encapsulates the core mechanics and experience of the game, further accentuated by visual effects such as camera shake and auditory effects such as wind and music.
+
+###5.2 Gameplay Description
     
 After the game is started, the player controls a first person character overlooking a large area. There are platforms and objects all around them, spawned through procedural generation, and the choice is theirs to do anything they want. There will be very visible collectibles and powerups and a score incrementing based on how fast and far they move away from the starting point. This may be in sort of a course generated world, or just an open expanse with random objects littering the sky. As the player gets higher and farther, the environment can change to give feedback to the player on their progress. Upon hitting a platform too hard, or falling to their death, the player will go to a game over screen where they can review their score and achievements.
                         
