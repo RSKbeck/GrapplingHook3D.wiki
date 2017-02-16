@@ -1,4 +1,4 @@
-Same as Characters and Story.
+The Game world is set in outer space. You start on a small platform and ahead of you is a chaotic line of space debris. In order to escape from The Monster, you need to jump off the platform then start swinging on the debris. If you fall too far below the line of debris, you won't be able to grapple on to anything, and you will fall to your death. You will need to keep maneuvering through the debris until you get to the trap. The trap is a large ring, a project created by NASA in 2140, that is supposed to destroy matter that passes through it. In the ring, there is a small hole you need to pass through to activate the ring, thus springing the trap and destroying The Monster.
 
 From the Book:
 
