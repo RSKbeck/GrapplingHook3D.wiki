@@ -25,23 +25,21 @@ Create wireframes, a type of functional visualization described on page 400, for
 
 There should really only be a few interfaces, mainly being the main menu screen and the game over screen. Since we aren’t planning on a true ‘win’ condition, the game over screen doubles as a ‘victory’ screen, allowing players to check their progress vs previous times and other statistics.
                             
-5.3.2 Rules
-If you have created a prototype, describing the rules of your game will be much easier. You will need to define all the game objects, concepts, their behaviors, and how they relate to one another in this section.
+##5.3.2 Rules
 
-Player - Main Character controlled by player
-Environment - Debris, Boulders, Trees, interesting visuals for the player to ‘hook’ on to
-Powerups - Boosts, Speedups, range increasers interact with the player while they fly
-Collectibles - Points, Trophies, Rings, etc for the player to collect as they explore and fly
+* Player - Main Character controlled by player
+* Environment - Debris, Boulders, Trees, interesting visuals for the player to ‘hook’ on to
+* Powerups - Boosts, Speedups, range increasers interact with the player while they fly
+* Collectibles - Points, Trophies, Rings, etc for the player to collect as they explore and fly
 
 
-5.3.3 Scoring/winning conditions
+##5.3.3 Scoring/winning conditions
                     
-Describe the scoring system and win conditions. These might be different for single player versus multiplayer or if you have several modes of competition.
-
-Distance, time, speed, all factor into the score, live as long as you can, collect as much as you can, fly as far and as high as you can.
+Distance, time, speed, all factor into the score. The goals are to live as long as you can, collect as much as you can, and fly as far and as high as you can.
                     
-Modes and other features
-If your game has different modes of play, such as single and multiplayer modes, or other features that will affect the implementation of the gameplay, you will need to describe them here.
+###Modes and other features
+
+Right now all we have planned is Single Player. There will probably be modes with power-ups and without power-ups.
 
 Levels
 The designs for each level should be laid out here. The more detailed the be er.
