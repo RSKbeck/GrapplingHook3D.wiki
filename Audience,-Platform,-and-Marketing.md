@@ -1,3 +1,8 @@
+Our target audience is the type of gamer that prefers high speed platforming games.  Decisions in the game are made on the fly and require quick reactions to survive and advance.  The target demographic for our game is people of either gender who enjoy fast paced gameplay.
+
+The gaming platforms we’re targeting are PC, XBox, and Playstation systems. The controls for our game are easily translated from mouse and keyboard into gamepad controls.
+
+
 Include Target Audience, Platform, and Feature Comparison. You don’t have to write Top Performers or Sales Expectations, unless you want to.
 
 From the Book:
