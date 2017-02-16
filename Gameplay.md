@@ -21,9 +21,9 @@ After the game is started, the player controls a first person character overlook
 
 ##5.3.1 Interfaces
                             
-Create wireframes, a type of functional visualization described on page 400, for every interface the artists will need to create. Each wireframe should include a description of how each interface feature functions. Make sure you detail out the various states for each interface.
+![Interfaces Wireframe](http://i.imgur.com/zHJTlLp.png)
 
-There should really only be a few interfaces, mainly being the main menu screen and the game over screen. Since we aren’t planning on a true ‘win’ condition, the game over screen doubles as a ‘victory’ screen, allowing players to check their progress vs previous times and other statistics.
+There will be basic interfaces for the main menu, pause menu, options menu, score list, and the game over screen. Since we aren’t planning on a true ‘win’ condition, the game over screen could double as a score list too, allowing players to check their progress vs previous times and other statistics. The HUD will contain the player's score as well as a meter on the bottom for their speed and another meter or indicator letting them know if they can use the boost ability or not. The menus will just contain buttons for navigation.
                             
 ##5.3.2 Rules
 
