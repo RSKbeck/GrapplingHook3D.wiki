@@ -1,3 +1,5 @@
+# Grapplenaut
+
 ###Welcome to the Grapplenaut wiki!
 
 ## Contents
