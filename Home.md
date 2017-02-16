@@ -1,1 +1,1 @@
-Welcome to the Grappling Hook 3D wiki!
+Welcome to the Grapplenaut wiki!
