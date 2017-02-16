@@ -50,7 +50,7 @@ Some levels are spread out and some are tightly packed into a line.
 
 #Flowchart
 
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Grappling Hook 3D flowchart")
+![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/LampFlowchart.svg/220px-LampFlowchart.svg.png "Grappling Hook 3D flowchart")
 
 5.7.1 Features
 5.7.2 Details 
