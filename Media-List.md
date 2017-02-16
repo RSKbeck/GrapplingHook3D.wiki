@@ -1,15 +1,30 @@
-Use this as an opportunity to start thinking about what blueprints and other assets you will create. If people have their own assets to work on, it will help avoid merge conflicts.
+## Interface assets
 
-From the Book:
+- Main Menu
+- HUD
+- Pause Menu
+- Options
+- Score Screen
 
-9. Media List List all of the media that will need to be produced. The specifi cs of your game will dictate what categories you need to include. Be detailed with this list, and create a fi le naming convention up front. This can avoid a lot of confusion later on. 
+## Environments
 
-9.1: Interface assets 
+- Debris Models
+- Starting Platform
+- Skybox
 
-9.2: Environments 
+## Characters
 
-9.3: Characters 
+- The Grapplenaut
+- The Monster
 
-9.4: Animation 
+## Animation
 
-9.5: Music and sound eff ects 
+- Intro
+- Monster Death
+
+## Music and sound effects
+
+- Background Music
+- Grapple Sound Effects
+- High Speed
+- The Monster approaching
