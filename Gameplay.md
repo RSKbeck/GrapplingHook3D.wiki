@@ -1,13 +1,13 @@
-###5.1 Core Gameplay
+#5.1 Core Gameplay
 
 The core gameplay revolves around rapid decision making while 3D platforming. There is no map to memorize, no shortcuts to learn to get to the end of the level. You use tools such as your grappling hook to conquer the stage and advance as far as you can, for a new experience each time. In our software prototype, this grappling hook will pull you towards and slingshot you past objects, either launching you in the air, catching you while you fall, or propelling you forwards. This sense of speed and freedom really encapsulates the core mechanics and experience of the game, further accentuated by visual effects such as camera shake and auditory effects such as wind and music.
 
-###5.2 Gameplay Description
+#5.2 Gameplay Description
     
 After the game is started, the player controls a first person character overlooking a large area. There are platforms and objects all around them, spawned through procedural generation, and the choice is theirs to do anything they want. There will be very visible collectibles and powerups and a score incrementing based on how fast and far they move away from the starting point. This may be in sort of a course generated world, or just an open expanse with random objects littering the sky. As the player gets higher and farther, the environment can change to give feedback to the player on their progress. Upon hitting a platform too hard, or falling to their death, the player will go to a game over screen where they can review their score and achievements.
                         
                                                      
-###5.3  Controls
+#5.3  Controls
 
 |Action|Mouse/Keyboard|Controller|
 |:----:|:------------:|:--------:|
@@ -19,7 +19,7 @@ After the game is started, the player controls a first person character overlook
 |Jump|Space|A|
 
 
-5.3.1 Interfaces
+##5.3.1 Interfaces
                             
 Create wireframes, a type of functional visualization described on page 400, for every interface the artists will need to create. Each wireframe should include a description of how each interface feature functions. Make sure you detail out the various states for each interface.
 
@@ -37,19 +37,18 @@ There should really only be a few interfaces, mainly being the main menu screen 
                     
 Distance, time, speed, all factor into the score. The goals are to live as long as you can, collect as much as you can, and fly as far and as high as you can.
                     
-###Modes and other features
+#Modes and other features
 
-Right now all we have planned is Single Player. There will probably be modes with power-ups and without power-ups.
+Right now all we have planned is Single Player. There will probably be modes with power-ups and without power-ups, as well as different density of generated debris.
 
-Levels
-The designs for each level should be laid out here. The more detailed the be er.
+#Levels
 
+Levels are differentiated by density of the generated debris and frequency of power ups. 
 
-
-Flowchart
-Create a flowchart showing all the areas and screens that will need to be created.
+Some levels are spread out and some are tightly packed into a line. 
 
 
+#Flowchart
 
 5.7.1 Features
 5.7.2 Details 
