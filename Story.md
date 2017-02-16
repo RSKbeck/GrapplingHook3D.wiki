@@ -8,6 +8,6 @@ Long ago, the entire solar system was destroyed to a massive supernova from the 
 
 7.2: Complete story  This is your chance to outline the entire story. Do so in a way that mirrors the gameplay. Do not just tell your story, but structure it so that it unfolds as the game progresses. 
 
-7.3: Backstory  Describe any important elements of your story that do not tie directly into the gameplay. Much of this might not actually make it into the game, but it might be good to have it for reference. 
-
 7.4: Narrative devices  Describe the various ways in which you plan to reveal the story. What are the devices you plan to use to tell the story? 
+
+We plan to use animations to reveal the story. In the beginning, there will be one where the monster is in a deep dark fog that is coming speedily towards you. You turn away quickly and start your escape. While you are escaping, if the fog is getting closer to you, the atmosphere around you will get darker and stormier. If the fog catches you, we will start an animation where the fog consumes the player. Also, if you enter the killz zone, another animation will start where the character falls out of space. Finally, when you spring the trap, the camera angle will change directions and face the character escaping the trap and leaving the monster to die.
