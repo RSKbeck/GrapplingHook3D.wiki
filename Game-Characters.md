@@ -1,4 +1,4 @@
-In Grapplenaut, there are only 2 characters: the main PC, Johnny, and your enemy, The Monster.  
+In Grapplenaut, there are only 2 characters: The enemy, The Monster and the main PC, Johnny.  
 
 
 **The Monster**
