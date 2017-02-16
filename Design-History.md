@@ -1,1 +1,3 @@
-In addition to the version history of your wiki, provide a section that outlines major changes/versions of your design document
+|Date|Version|Description|
+|:----:|:------------:|:--------:|
+|2/15/17|1.0|Initial Version. Copied from Google Doc.|
