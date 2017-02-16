@@ -41,6 +41,8 @@ Distance, time, speed, all factor into the score. The goals are to live as long 
 
 Right now all we have planned is Single Player. There will probably be modes with power-ups and without power-ups, as well as different density of generated debris.
 
+2 Different game modes, Free Play and a limited distance mode.
+
 #Levels
 
 Levels are differentiated by density of the generated debris and frequency of power ups. 
@@ -52,5 +54,14 @@ Some levels are spread out and some are tightly packed into a line.
 
 ![alt text](http://i.imgur.com/f6ySRsv.png "Grappling Hook 3D flowchart")
 
-5.7.1 Features
-5.7.2 Details 
+###5.7.1 Features
+
+Features:
+
+* Grappling Hook
+* 3D
+* High Speeds
+* Audio
+
+###5.7.2 Details 
+
